@@ -1,0 +1,11 @@
+{
+  "connections": [
+    {
+      "ServerName": "<Server Name>",
+      "TokenGenURL": "https://<Portal or AGOL>/server/admin/generateToken",
+      "DirURL": "PORTAL: https://<Portal>/portal/sharing/rest/portals/self/roles OR AGOL: https://<Org>.arcgis.com/sharing/rest/portals/self/roles",
+      "Username": "",
+      "Password": ""
+    }
+  ]
+}
